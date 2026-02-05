@@ -1,0 +1,68 @@
+@use '../functions' as *;
+
+.portfolios {
+  margin-top: rem(56px);
+
+  &__desc {
+font-family: var(--font-family);
+font-weight: 600;
+font-size: rem(20px);
+color: var(--green-2);
+
+}
+
+&__container {
+  display: flex;
+  flex-wrap: wrap;
+}
+}
+
+.couple {
+  margin-top: rem(16px);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: rem(16px);
+  text-align: center;
+
+  @media (max-width: 1023px) {
+    grid-template-columns: repeat(1, 2fr);
+
+  }
+  
+
+  &__text {
+    position: relative;
+    bottom: rem(64px);
+
+  }
+
+  &__desc {
+font-family: var(--font-family);
+font-weight: 400;
+font-size: rem(14px);
+text-align: center;
+color: var(--white-2);
+margin-bottom: rem(5px);
+  }
+
+  &__link {
+font-family: var(--second-family);
+font-weight: 700;
+font-size: rem(24px);
+  }
+  
+  &__img {
+    width: 100%;
+    height: auto;
+    display: block;
+    @media (max-width: 767px) {
+      width: rem(300px);
+    }
+  }
+  
+}
+
+a.link {
+color: var(--white);
+}
+

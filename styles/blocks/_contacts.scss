@@ -1,0 +1,156 @@
+@use '../functions' as *;
+
+.contacts {
+  margin-top: rem(56px);
+
+  &__container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    @media (max-width: 767px) {
+      justify-content: center;
+    }
+  }
+}
+
+.information {
+
+  &__title {
+font-family: var(--second-family);
+font-weight: 700;
+font-size: rem(32px);
+color: var(--green-3);
+  }
+
+  &__desc {
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+line-height: 150%;
+color: var(--green-6);
+margin-top: rem(4px);
+  }
+
+  &__btn {
+border-radius: 8px;
+padding: 10px 55px;
+background: var(--green-3);
+
+font-family: var(--font-family);
+font-weight: 600;
+font-size: rem(16px);
+text-align: center;
+color: var(--white);
+margin-top: rem(24px);
+@media (max-width:767px) {
+  width: 100%;
+}
+  }
+}
+
+.contact {
+  
+  &__desc {
+font-family: var(--font-family);
+font-weight: 500;
+font-size: rem(16px);
+color: var(--green-3);
+margin-top: rem(24px);
+  }
+
+  &__form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: rem(5px);
+    @media (max-width: 767px) {
+    grid-template-columns: repeat(auto-fit, minmax(362px, 1fr));
+}
+  }
+
+  &__input {
+border: 1px solid var(--white-2);
+border-radius: 8px;
+padding: 8px 16px;
+
+
+font-family: var(--font-family);
+font-weight: 400;
+font-size: rem(16px);
+color: var(--green-3);
+
+}
+
+&__active {
+border: 1px solid var(--white-2);
+border-radius: 8px;
+padding: 8px 16px 130px 16px;
+height: rem(162px);
+
+font-family: var(--font-family);
+font-weight: 400;
+font-size: rem(16px);
+color: var(--green-3);
+
+}
+}
+
+.married {
+  margin-top: rem(24px);
+
+  &__desc {
+font-family: var(--font-family);
+font-weight: 500;
+font-size: rem(16px);
+color: var(--green-3);
+  }
+}
+
+.map {
+  margin-top: rem(68px);
+
+  &__office {
+
+    @media (max-width:767px) {
+      text-align: center;
+}
+  }
+
+  &__title {
+font-family: var(--font-family);
+font-weight: 500;
+font-size: rem(16px);
+color: var(--green-3);
+margin-top: rem(24px);
+  }
+
+  &__desc {
+font-family: var(--font-family);
+font-weight: 400;
+font-size: rem(16px);
+color: var(--green-2);
+margin-top: rem(8px);
+}
+
+  &__coz {
+    margin-top: rem(16px);
+    display: flex;
+    gap: rem(6px);
+    align-items: center;
+    @media (max-width: 767px) {
+      justify-content: center;
+    }
+  }
+
+  &__img {
+    @media (max-width: 767px) {
+      max-width: 362px;
+    }
+  }
+
+  &__follow {
+    @media (max-width: 767px) {
+        text-align: center;
+    }
+  }
+
+}

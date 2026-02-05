@@ -1,0 +1,35 @@
+@font-face {
+    font-family: 'Switzer';
+    src: local('Switzer Semibold'), local('Switzer-Semibold'),
+        url('Switzer-Semibold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Switzer';
+    src: local('Switzer Medium'), local('Switzer-Medium'),
+        url('Switzer-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bosk Test';
+    src: local('Bosk'),
+        url('Bosk.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Switzer';
+    src: local('Switzer Regular'), local('Switzer-Regular'),
+        url('Switzer-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
